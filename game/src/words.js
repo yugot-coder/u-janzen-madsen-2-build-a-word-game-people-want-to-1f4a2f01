@@ -1,0 +1,51 @@
+// The blend book: every round smelts two ordinary words into one. Each entry names the two
+// source words, the single word they blend into, a one-line clue for it, and a difficulty tier.
+// The blends are all common English words whose spelling is the natural overlap of the two
+// sources, so a player can work each one out from the words and the clue alone.
+export const BLENDS = [
+  // Easy: short, familiar blends.
+  { a: 'SMOKE', b: 'FOG', blend: 'SMOG', clue: 'hazy air hanging over a city', tier: 'easy' },
+  { a: 'WEB', b: 'LOG', blend: 'BLOG', clue: 'an online diary', tier: 'easy' },
+  { a: 'MOTOR', b: 'HOTEL', blend: 'MOTEL', clue: 'a roadside inn for drivers', tier: 'easy' },
+  { a: 'SPOON', b: 'FORK', blend: 'SPORK', clue: 'a spoon that is also a fork', tier: 'easy' },
+  { a: 'BREAKFAST', b: 'LUNCH', blend: 'BRUNCH', clue: 'a lazy late-morning meal', tier: 'easy' },
+  { a: 'CAMERA', b: 'RECORDER', blend: 'CAMCORDER', clue: 'a camera that films as well', tier: 'easy' },
+  { a: 'STAY', b: 'VACATION', blend: 'STAYCATION', clue: 'a holiday spent at home', tier: 'easy' },
+  { a: 'VIDEO', b: 'BLOG', blend: 'VLOG', clue: 'a diary you watch, not read', tier: 'easy' },
+  { a: 'HUNGRY', b: 'ANGRY', blend: 'HANGRY', clue: 'angry only because you are hungry', tier: 'easy' },
+  { a: 'PHONE', b: 'TABLET', blend: 'PHABLET', clue: 'a phone too big for its pocket', tier: 'easy' },
+  { a: 'FRIEND', b: 'ENEMY', blend: 'FRENEMY', clue: 'a friend who is also a rival', tier: 'easy' },
+  { a: 'CHILL', b: 'RELAX', blend: 'CHILLAX', clue: 'to relax, but cooler', tier: 'easy' },
+  { a: 'GUESS', b: 'ESTIMATE', blend: 'GUESSTIMATE', clue: 'a rough guess with numbers in it', tier: 'easy' },
+  { a: 'FREE', b: 'PREMIUM', blend: 'FREEMIUM', clue: 'free to start, pay to unlock more', tier: 'easy' },
+  // Medium: longer words, still everyday blends.
+  { a: 'GLAMOUR', b: 'CAMPING', blend: 'GLAMPING', clue: 'camping, but with a real bed', tier: 'medium' },
+  { a: 'WEB', b: 'SEMINAR', blend: 'WEBINAR', clue: 'a seminar you join from your sofa', tier: 'medium' },
+  { a: 'SITUATION', b: 'COMEDY', blend: 'SITCOM', clue: 'a funny show about everyday life', tier: 'medium' },
+  { a: 'ROMANTIC', b: 'COMEDY', blend: 'ROMCOM', clue: 'a love story that makes you laugh', tier: 'medium' },
+  { a: 'DRAMA', b: 'COMEDY', blend: 'DRAMEDY', clue: 'a story sad and funny at once', tier: 'medium' },
+  { a: 'COSTUME', b: 'PLAY', blend: 'COSPLAY', clue: 'dressing up as a favourite character', tier: 'medium' },
+  { a: 'EMOTION', b: 'ICON', blend: 'EMOTICON', clue: 'a face made from punctuation', tier: 'medium' },
+  { a: 'NET', b: 'CITIZEN', blend: 'NETIZEN', clue: 'a citizen of the internet', tier: 'medium' },
+  { a: 'WORK', b: 'ALCOHOLIC', blend: 'WORKAHOLIC', clue: 'someone addicted to the office', tier: 'medium' },
+  { a: 'CHOCOLATE', b: 'ALCOHOLIC', blend: 'CHOCOHOLIC', clue: 'someone who cannot resist chocolate', tier: 'medium' },
+  { a: 'SHOP', b: 'ALCOHOLIC', blend: 'SHOPAHOLIC', clue: 'someone addicted to shopping', tier: 'medium' },
+  { a: 'MOCK', b: 'DOCUMENTARY', blend: 'MOCKUMENTARY', clue: 'a fake documentary, played for laughs', tier: 'medium' },
+  { a: 'BIOGRAPHY', b: 'PICTURE', blend: 'BIOPIC', clue: 'a film about a real person’s life', tier: 'medium' },
+  { a: 'BROTHER', b: 'ROMANCE', blend: 'BROMANCE', clue: 'a very close friendship between men', tier: 'medium' },
+  // Hard: long blends and quiet ones where the join is easy to miss.
+  { a: 'INFORMATION', b: 'ENTERTAINMENT', blend: 'INFOTAINMENT', clue: 'news that wants to amuse you', tier: 'hard' },
+  { a: 'EDUCATION', b: 'ENTERTAINMENT', blend: 'EDUTAINMENT', clue: 'learning disguised as fun', tier: 'hard' },
+  { a: 'ADVERTISEMENT', b: 'EDITORIAL', blend: 'ADVERTORIAL', clue: 'an advert dressed up as an article', tier: 'hard' },
+  { a: 'INFORMATION', b: 'COMMERCIAL', blend: 'INFOMERCIAL', clue: 'an advert that teaches (and sells)', tier: 'hard' },
+  { a: 'DOCUMENTARY', b: 'DRAMA', blend: 'DOCUDRAMA', clue: 'a true story, acted out', tier: 'hard' },
+  { a: 'GIGANTIC', b: 'ENORMOUS', blend: 'GINORMOUS', clue: 'really, really big', tier: 'hard' },
+  { a: 'FANTASTIC', b: 'FABULOUS', blend: 'FANTABULOUS', clue: 'wonderful, times two', tier: 'hard' },
+  { a: 'LABRADOR', b: 'POODLE', blend: 'LABRADOODLE', clue: 'a friendly dog, half Labrador, half poodle', tier: 'hard' },
+  { a: 'PICTURE', b: 'ELEMENT', blend: 'PIXEL', clue: 'the tiniest dot of a picture', tier: 'hard' },
+  { a: 'MODULATOR', b: 'DEMODULATOR', blend: 'MODEM', clue: 'the box that connects you to the net', tier: 'hard' },
+  { a: 'SIMULTANEOUS', b: 'BROADCAST', blend: 'SIMULCAST', clue: 'the same show on every channel at once', tier: 'hard' },
+  { a: 'TELEVISION', b: 'MARATHON', blend: 'TELETHON', clue: 'a very long TV fundraiser', tier: 'hard' },
+  { a: 'ROCK', b: 'DOCUMENTARY', blend: 'ROCKUMENTARY', clue: 'a film about a band’s life', tier: 'hard' },
+  { a: 'NEWS', b: 'BROADCAST', blend: 'NEWSCAST', clue: 'the news, read out on air', tier: 'hard' },
+];
